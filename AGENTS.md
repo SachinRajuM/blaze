@@ -1,6 +1,3 @@
-import pypandoc
-
-content = r"""# AGENT.md — Smart Supply Chain Management System
 
 ## 1. Project Overview
 
